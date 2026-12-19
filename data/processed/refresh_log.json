@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-08-13T23:10:13.413996+00:00",
-    "prev_date": "2026-08-12",
-    "new_date": "2026-05-22",
-    "rows_added": 1,
-    "status": "success",
-    "regime": "Risk-On",
-    "confidence": 0.9995
-  },
-  {
     "timestamp": "2026-08-14T22:47:17.668080+00:00",
     "prev_date": "2026-08-13",
     "new_date": "2026-05-22",
@@ -808,5 +799,14 @@
     "status": "success",
     "regime": "Risk-On",
     "confidence": 1.0
+  },
+  {
+    "timestamp": "2026-12-19T01:28:33.300426+00:00",
+    "prev_date": "2026-12-17",
+    "new_date": "2026-12-19",
+    "rows_added": 0,
+    "status": "skipped_weekend",
+    "regime": null,
+    "confidence": null
   }
 ]
